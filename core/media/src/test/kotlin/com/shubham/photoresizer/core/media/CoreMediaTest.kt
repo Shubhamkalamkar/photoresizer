@@ -7,6 +7,7 @@ import com.shubham.photoresizer.core.common.result.ProcessingError
 import com.shubham.photoresizer.core.common.result.VerificationFailureReason
 import com.shubham.photoresizer.core.media.decode.DecodeSamplingCalculator
 import com.shubham.photoresizer.core.media.exif.ExifOrientation
+import com.shubham.photoresizer.core.media.metadata.MediaUriSupport
 import com.shubham.photoresizer.core.media.model.ImageOutputSpec
 import com.shubham.photoresizer.core.media.model.OutputFileNameBuilder
 import com.shubham.photoresizer.core.media.storage.StorageSpaceEvaluator
@@ -178,5 +179,31 @@ class CoreMediaTest {
             "scan.webp",
             OutputFileNameBuilder.buildFileName("scan.jpeg", "", ImageFormat.WEBP),
         )
+    }
+
+    @Test
+    fun mediaUriSupport_omitsDocumentColumnsForPickerUrisAndRedactsDetails() {
+        val pickerProjection = MediaUriSupport.openableProjection(
+            isDocumentUri = false,
+            displayNameColumn = "_display_name",
+            sizeColumn = "_size",
+            lastModifiedColumn = "last_modified",
+        )
+        assertEquals(listOf("_display_name", "_size"), pickerProjection.toList())
+
+        val documentProjection = MediaUriSupport.openableProjection(
+            isDocumentUri = true,
+            displayNameColumn = "_display_name",
+            sizeColumn = "_size",
+            lastModifiedColumn = "last_modified",
+        )
+        assertEquals(listOf("_display_name", "_size", "last_modified"), documentProjection.toList())
+
+        assertEquals("content://media", MediaUriSupport.redactedUriLabel("content", "media"))
+        assertEquals("unknown://none", MediaUriSupport.redactedUriLabel(null, " "))
+
+        assertTrue(MediaUriSupport.indicatesPermissionDenied("open failed: EACCES (Permission denied)"))
+        assertFalse(MediaUriSupport.indicatesPermissionDenied("No such file or directory"))
+        assertFalse(MediaUriSupport.indicatesPermissionDenied(null))
     }
 }

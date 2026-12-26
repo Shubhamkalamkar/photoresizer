@@ -1,3 +1,5 @@
 <resources>
     <string name="app_name">फोटो आणि दस्तऐवज युटिलिटी</string>
+    <string name="splash_tagline">कॉम्प्रेस • रीसाइझ • कन्वर्ट • पडताळणी</string>
+    <string name="splash_offline_badge">100% ऑफलाइन • थेट फोनवर प्रक्रिया</string>
 </resources>

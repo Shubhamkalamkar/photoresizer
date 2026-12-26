@@ -1,3 +1,5 @@
 <resources>
     <string name="app_name">फ़ोटो और दस्तावेज़ यूटिलिटी</string>
+    <string name="splash_tagline">संपीड़ित • रीसाइज़ • कन्वर्ट • सत्यापित</string>
+    <string name="splash_offline_badge">100% ऑफ़लाइन • पूरी तरह ऑन-डिवाइस</string>
 </resources>

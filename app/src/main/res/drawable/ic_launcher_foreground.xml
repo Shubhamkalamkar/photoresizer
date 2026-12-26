@@ -1,30 +1,68 @@
+<?xml version="1.0" encoding="utf-8"?>
 <vector xmlns:android="http://schemas.android.com/apk/res/android"
-    xmlns:aapt="http://schemas.android.com/aapt"
     android:width="108dp"
     android:height="108dp"
     android:viewportWidth="108"
     android:viewportHeight="108">
-    <path android:pathData="M31,63.928c0,0 6.4,-11 12.1,-13.1c7.2,-2.6 26,-1.4 26,-1.4l38.1,38.1L107,108.928l-32,-1L31,63.928z">
-        <aapt:attr name="android:fillColor">
-            <gradient
-                android:endX="85.84757"
-                android:endY="92.4963"
-                android:startX="42.9492"
-                android:startY="49.59793"
-                android:type="linear">
-                <item
-                    android:color="#44000000"
-                    android:offset="0.0" />
-                <item
-                    android:color="#00000000"
-                    android:offset="1.0" />
-            </gradient>
-        </aapt:attr>
-    </path>
+
+    <!-- Soft drop shadow under central photo card -->
+    <path
+        android:fillColor="#28001A24"
+        android:pathData="M43.5,41.5L64.5,41.5A5.5,5.5 0,0 1,70 47L70,66A5.5,5.5 0,0 1,64.5 71.5L43.5,71.5A5.5,5.5 0,0 1,38 66L38,47A5.5,5.5 0,0 1,43.5 41.5z" />
+
+    <!-- Crisp white resize / viewfinder brackets (safe inside 33dp radius) -->
+    <path
+        android:fillColor="#00000000"
+        android:pathData="M32.5,43.5 L32.5,35.5 C32.5,33.84 33.84,32.5 35.5,32.5 L43.5,32.5"
+        android:strokeWidth="3.8"
+        android:strokeColor="#E8F6FA"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round" />
+    <path
+        android:fillColor="#00000000"
+        android:pathData="M64.5,32.5 L72.5,32.5 C74.16,32.5 75.5,33.84 75.5,35.5 L75.5,43.5"
+        android:strokeWidth="3.8"
+        android:strokeColor="#E8F6FA"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round" />
+    <path
+        android:fillColor="#00000000"
+        android:pathData="M32.5,64.5 L32.5,72.5 C32.5,74.16 33.84,75.5 35.5,75.5 L43.5,75.5"
+        android:strokeWidth="3.8"
+        android:strokeColor="#E8F6FA"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round" />
+
+    <!-- Central rounded photo / document card -->
+    <path
+        android:fillColor="#F8FCFD"
+        android:pathData="M43.5,39L64.5,39A5.5,5.5 0,0 1,70 44.5L70,63.5A5.5,5.5 0,0 1,64.5 69L43.5,69A5.5,5.5 0,0 1,38 63.5L38,44.5A5.5,5.5 0,0 1,43.5 39z" />
+
+    <!-- Minimal sun inside photo card -->
+    <path
+        android:fillColor="#167C98"
+        android:pathData="M46.8,44.2A3.1,3.1 0,1 1,46.79 44.2z" />
+
+    <!-- Layered geometric mountain peaks inside photo card -->
+    <path
+        android:fillColor="#0E6078"
+        android:pathData="M38,63.5 L47.2,52.6 L55.2,60.6 L60.2,55.2 L70,64.2 L70,64.5 A5.5,5.5 0,0 1,64.5 69 L43.5,69 A5.5,5.5 0,0 1,38 63.5z" />
+    <path
+        android:fillColor="#0A4658"
+        android:pathData="M51,69 L60.2,55.2 L70,64.2 L70,64.5 A5.5,5.5 0,0 1,64.5 69 Z" />
+
+    <!-- Verified emerald badge (crisp white outer ring, strictly inside safe zone) -->
     <path
         android:fillColor="#FFFFFF"
-        android:fillType="nonZero"
-        android:pathData="M65.3,45.828l3.8,-6.6c0.2,-0.4 0.1,-0.9 -0.3,-1.1c-0.4,-0.2 -0.9,-0.1 -1.1,0.3l-3.9,6.7c-6.3,-2.8 -13.4,-2.8 -19.7,0l-3.9,-6.7c-0.2,-0.4 -0.7,-0.5 -1.1,-0.3C38.8,38.328 38.7,38.828 38.9,39.228l3.8,6.6C36.2,49.428 31.7,56.028 31,63.928h46C76.3,56.028 71.8,49.428 65.3,45.828zM43.4,57.328c-0.8,0 -1.5,-0.5 -1.8,-1.2c-0.3,-0.7 -0.1,-1.5 0.4,-2.1c0.5,-0.5 1.4,-0.7 2.1,-0.4c0.7,0.3 1.2,1 1.2,1.8C45.3,56.528 44.5,57.328 43.4,57.328L43.4,57.328zM64.6,57.328c-0.8,0 -1.5,-0.5 -1.8,-1.2s-0.1,-1.5 0.4,-2.1c0.5,-0.5 1.4,-0.7 2.1,-0.4c0.7,0.3 1.2,1 1.2,1.8C66.5,56.528 65.6,57.328 64.6,57.328L64.6,57.328z"
-        android:strokeWidth="1"
-        android:strokeColor="#00000000" />
+        android:pathData="M67.5,56.5A11,11 0,1 1,67.49 56.5z" />
+    <path
+        android:fillColor="#159E63"
+        android:pathData="M67.5,58.7A8.8,8.8 0,1 1,67.49 58.7z" />
+    <path
+        android:fillColor="#00000000"
+        android:pathData="M63.4,67.6 L66.3,70.5 L71.9,64.6"
+        android:strokeWidth="2.8"
+        android:strokeColor="#FFFFFF"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round" />
 </vector>

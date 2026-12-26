@@ -1,3 +1,5 @@
 <resources>
     <string name="app_name">Photo &amp; Document Utility</string>
+    <string name="splash_tagline">Compress • Resize • Convert • Verify</string>
+    <string name="splash_offline_badge">100% Offline • On-Device Processing</string>
 </resources>
