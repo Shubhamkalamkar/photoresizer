@@ -1,0 +1,35 @@
+<resources>
+    <string name="presets_screen_title">Presets &amp; Checker</string>
+    <string name="presets_disclaimer_title">Templates, not official approvals</string>
+    <string name="presets_disclaimer_body">Bundled templates use common sizes only and never claim acceptance by any exam or government portal. Always confirm current portal rules before uploading.</string>
+    <string name="presets_checker_title">Requirement Checker</string>
+    <string name="presets_checker_custom_mode">Enter custom limits or tap any template below</string>
+    <string name="presets_label_w">Width</string>
+    <string name="presets_label_h">Height</string>
+    <string name="presets_label_max_kb">Max size</string>
+    <string name="presets_format_any">Any format</string>
+    <string name="presets_action_pick_check">Pick image to check</string>
+    <string name="presets_action_pick_another">Check another image</string>
+    <string name="presets_action_fix_compress">Compress</string>
+    <string name="presets_action_fix_resize">Resize</string>
+    <string name="presets_check_err_title">Could not read image</string>
+    <string name="presets_check_err_msg">Please choose a valid JPEG, PNG, or WebP file.</string>
+    <string name="presets_check_dim">Pixels</string>
+    <string name="presets_check_size">File size</string>
+    <string name="presets_check_format">Format</string>
+    <string name="presets_status_pass">PASS</string>
+    <string name="presets_status_fail">FAIL</string>
+    <string name="presets_search_hint">Search templates or region</string>
+    <string name="presets_cat_all">All</string>
+    <string name="presets_cat_forms">Form templates</string>
+    <string name="presets_cat_documents">Documents</string>
+    <string name="presets_cat_social">Social</string>
+    <string name="presets_cat_common">Common</string>
+    <string name="presets_empty_title">No matching templates</string>
+    <string name="presets_empty_msg">Try another keyword or enter custom requirements above.</string>
+    <string name="presets_badge_verified">Verified %s</string>
+    <string name="presets_badge_reverify">Needs reverification</string>
+    <string name="presets_badge_generic">Generic template</string>
+    <string name="presets_badge_custom">Custom</string>
+    <string name="presets_catalog_meta">Catalog v%1$s • Updated %2$s</string>
+</resources>

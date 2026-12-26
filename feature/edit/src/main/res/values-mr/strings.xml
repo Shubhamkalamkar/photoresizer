@@ -1,0 +1,62 @@
+<resources>
+    <string name="edit_screen_title">क्रॉप, रोटेट व फ्लिप</string>
+    <string name="edit_pick_title">संपादनासाठी फोटो निवडा</string>
+    <string name="edit_pick_subtitle">एक्सपोर्ट होईपर्यंत बदल सुरक्षित राहतात. EXIF ओरिएंटेशन फक्त एकदाच लागू होते.</string>
+    <string name="edit_action_pick">फोटो निवडा</string>
+    <string name="edit_action_pick_another">दुसरा फोटो निवडा</string>
+    <string name="edit_action_change_photo">फोटो बदला</string>
+    <string name="edit_action_apply">लागू करा व तपासा</string>
+    <string name="edit_action_save">गॅलरीत सेव्ह करा</string>
+    <string name="edit_action_save_as">म्हणून सेव्ह करा…</string>
+    <string name="edit_action_save_as_folder">इतर ठिकाणी सेव्ह करा…</string>
+    <string name="edit_action_share">शेअर करा</string>
+    <string name="edit_action_adjust">संपादन सुरू ठेवा</string>
+
+    <string name="edit_predicted_output">आउटपुट: %s</string>
+    <string name="edit_section_aspect_ratio">क्रॉप गुणोत्तर</string>
+    <string name="edit_ratio_free">फ्री</string>
+    <string name="edit_section_rotate_flip">रोटेट व फ्लिप</string>
+    <string name="edit_section_export">एक्सपोर्ट फॉरमॅट</string>
+    <string name="edit_label_quality">गुणवत्ता</string>
+
+    <string name="edit_cd_crop_preview">इमेज क्रॉप प्रिव्ह्यू</string>
+    <string name="edit_cd_undo">शेवटचा बदल मागे घ्या</string>
+    <string name="edit_cd_reset">सर्व बदल रीसेट करा</string>
+    <string name="edit_cd_rotate_left">डावीकडे 90 अंश फिरवा</string>
+    <string name="edit_cd_rotate_right">उजवीकडे 90 अंश फिरवा</string>
+    <string name="edit_cd_flip_h">आडवे फ्लिप करा</string>
+    <string name="edit_cd_flip_v">उभे फ्लिप करा</string>
+
+    <string name="edit_stage_preparing">तयारी सुरू आहे…</string>
+    <string name="edit_stage_decoding">सुरक्षित डिकोड…</string>
+    <string name="edit_stage_applying">क्रॉप आणि बदल लागू करत आहे…</string>
+    <string name="edit_stage_encoding">फाइल तयार करत आहे…</string>
+    <string name="edit_stage_verifying">आउटपुट पडताळणी…</string>
+
+    <string name="edit_result_verified_title">बदल पडताळले</string>
+    <string name="edit_result_saved_title">सेव्ह व पडताळले</string>
+    <string name="edit_result_verified_msg">मोजलेला %1$s • %2$s. सेव्ह किंवा शेअरसाठी तयार.</string>
+    <string name="edit_metric_dimensions">आकारमान</string>
+    <string name="edit_metric_size">फाइल आकार</string>
+    <string name="edit_metric_format">फॉरमॅट</string>
+
+    <string name="edit_discard_title">बदल रद्द करायचे?</string>
+    <string name="edit_discard_message">मागे गेल्यास सेव्ह न केलेले क्रॉप, रोटेट किंवा फ्लिप बदल गमावाल.</string>
+    <string name="edit_discard_confirm">काढून टाका</string>
+
+    <string name="edit_error_title">इमेज संपादित होऊ शकली नाही</string>
+    <string name="edit_err_permission">या फोटोचा अॅक्सेस उपलब्ध नाही. कृपया पुन्हा निवडा.</string>
+    <string name="edit_err_unsupported">हा इमेज फॉरमॅट समर्थित नाही.</string>
+    <string name="edit_err_corrupted">ही फाइल खराब किंवा न वाचता येणारी दिसते.</string>
+    <string name="edit_err_empty">ही फाइल रिकामी (0 बाइट्स) आहे.</string>
+    <string name="edit_err_storage">पुरेसे स्टोरेज उपलब्ध नाही.</string>
+    <string name="edit_err_oom">या इमेजसाठी जास्त मेमरी लागली.</string>
+    <string name="edit_err_verification">संपादित फाइल पडताळणीत अयशस्वी ठरली व हटवली गेली.</string>
+    <string name="edit_err_generic">संपादनादरम्यान अडचण आली. कृपया पुन्हा प्रयत्न करा.</string>
+
+    <string name="edit_toast_saved_gallery">Pictures/PhotoUtility मध्ये सेव्ह केले</string>
+    <string name="edit_toast_saved_saf">फाइल सेव्ह झाली</string>
+    <string name="edit_toast_save_failed">फाइल सेव्ह झाली नाही.</string>
+    <string name="edit_toast_share_failed">शेअर शीट उघडली नाही.</string>
+    <string name="edit_toast_cancelled">संपादन रद्द केले.</string>
+</resources>

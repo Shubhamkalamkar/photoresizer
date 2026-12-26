@@ -1,0 +1,62 @@
+<resources>
+    <string name="edit_screen_title">Crop, Rotate &amp; Flip</string>
+    <string name="edit_pick_title">Choose a photo to edit</string>
+    <string name="edit_pick_subtitle">Edits stay non-destructive until export. EXIF orientation is applied once with zero double-rotation.</string>
+    <string name="edit_action_pick">Choose photo</string>
+    <string name="edit_action_pick_another">Choose another photo</string>
+    <string name="edit_action_change_photo">Change photo</string>
+    <string name="edit_action_apply">Apply &amp; verify</string>
+    <string name="edit_action_save">Save to Gallery</string>
+    <string name="edit_action_save_as">Save as…</string>
+    <string name="edit_action_save_as_folder">Save to another location…</string>
+    <string name="edit_action_share">Share</string>
+    <string name="edit_action_adjust">Keep editing</string>
+
+    <string name="edit_predicted_output">Output: %s</string>
+    <string name="edit_section_aspect_ratio">Crop ratio</string>
+    <string name="edit_ratio_free">Free</string>
+    <string name="edit_section_rotate_flip">Rotate &amp; flip</string>
+    <string name="edit_section_export">Export format</string>
+    <string name="edit_label_quality">Quality</string>
+
+    <string name="edit_cd_crop_preview">Image crop preview</string>
+    <string name="edit_cd_undo">Undo last edit</string>
+    <string name="edit_cd_reset">Reset all edits</string>
+    <string name="edit_cd_rotate_left">Rotate 90 degrees left</string>
+    <string name="edit_cd_rotate_right">Rotate 90 degrees right</string>
+    <string name="edit_cd_flip_h">Flip horizontally</string>
+    <string name="edit_cd_flip_v">Flip vertically</string>
+
+    <string name="edit_stage_preparing">Preparing…</string>
+    <string name="edit_stage_decoding">Decoding safely…</string>
+    <string name="edit_stage_applying">Applying crop &amp; transform…</string>
+    <string name="edit_stage_encoding">Encoding output…</string>
+    <string name="edit_stage_verifying">Verifying output file…</string>
+
+    <string name="edit_result_verified_title">Edits verified</string>
+    <string name="edit_result_saved_title">Saved &amp; verified</string>
+    <string name="edit_result_verified_msg">Measured %1$s • %2$s. Ready to save or share.</string>
+    <string name="edit_metric_dimensions">Dimensions</string>
+    <string name="edit_metric_size">File size</string>
+    <string name="edit_metric_format">Format</string>
+
+    <string name="edit_discard_title">Discard edits?</string>
+    <string name="edit_discard_message">Going back will lose your unsaved crop, rotate, or flip changes.</string>
+    <string name="edit_discard_confirm">Discard</string>
+
+    <string name="edit_error_title">Could not edit image</string>
+    <string name="edit_err_permission">Access to this photo is no longer available. Please pick it again.</string>
+    <string name="edit_err_unsupported">This image format is not supported.</string>
+    <string name="edit_err_corrupted">This file appears damaged or unreadable.</string>
+    <string name="edit_err_empty">This file is empty (0 bytes).</string>
+    <string name="edit_err_storage">Not enough free storage space.</string>
+    <string name="edit_err_oom">This image required too much memory.</string>
+    <string name="edit_err_verification">The edited file failed safety verification and was discarded.</string>
+    <string name="edit_err_generic">Something went wrong while editing. Please try again.</string>
+
+    <string name="edit_toast_saved_gallery">Saved to Pictures/PhotoUtility</string>
+    <string name="edit_toast_saved_saf">File saved</string>
+    <string name="edit_toast_save_failed">Could not save file. Please retry.</string>
+    <string name="edit_toast_share_failed">Could not open share sheet on this device.</string>
+    <string name="edit_toast_cancelled">Edit cancelled and temporary files removed.</string>
+</resources>

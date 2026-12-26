@@ -1,0 +1,59 @@
+<resources>
+    <string name="convert_screen_title">फॉरमॅट बदला</string>
+    <string name="convert_pick_title">बदलण्यासाठी फोटो निवडा</string>
+    <string name="convert_pick_subtitle">पडताळलेल्या हेडर आणि डिकोड तपासणीसह JPEG, PNG व WebP मध्ये सुरक्षित बदला.</string>
+    <string name="convert_action_pick">फोटो निवडा</string>
+    <string name="convert_action_pick_another">दुसरा फोटो निवडा</string>
+    <string name="convert_action_process">%s मध्ये बदला</string>
+    <string name="convert_action_save">गॅलरीत सेव्ह करा</string>
+    <string name="convert_action_save_as">म्हणून सेव्ह करा…</string>
+    <string name="convert_action_save_as_folder">इतर ठिकाणी सेव्ह करा…</string>
+    <string name="convert_action_share">शेअर करा</string>
+    <string name="convert_action_adjust">पुन्हा बदला</string>
+
+    <string name="convert_section_target">लक्ष्य फॉरमॅट</string>
+    <string name="convert_label_quality">गुणवत्ता</string>
+    <string name="convert_lossless_note">लॉसलेस एन्कोडिंग गुणवत्ता स्लायडरशिवाय प्रत्येक पिक्सेल जपते.</string>
+    <string name="convert_webp_lossless_title">लॉसलेस WebP</string>
+    <string name="convert_webp_lossless_desc">अचूक पिक्सेल गुणवत्ता (लॉसी WebP पेक्षा सहसा मोठी फाइल).</string>
+    <string name="convert_alpha_flatten_title">पारदर्शक पार्श्वभूमी आढळली</string>
+    <string name="convert_alpha_flatten_desc">JPEG पारदर्शकता सपोर्ट करत नाही. खाली पार्श्वभूमी रंग निवडा:</string>
+    <string name="convert_alpha_preserved_title">पारदर्शकता कायम राहील</string>
+    <string name="convert_alpha_preserved_desc">%s पारदर्शकता सपोर्ट करते व पारदर्शक भाग कायम ठेवते.</string>
+    <string name="convert_bg_white">पांढरी पार्श्वभूमी</string>
+    <string name="convert_bg_gray">फिकट राखाडी पार्श्वभूमी</string>
+    <string name="convert_bg_black">काळी पार्श्वभूमी</string>
+
+    <string name="convert_stage_preparing">तयारी सुरू आहे…</string>
+    <string name="convert_stage_decoding">सुरक्षित डिकोड…</string>
+    <string name="convert_stage_converting">फॉरमॅट बदलत आहे…</string>
+    <string name="convert_stage_verifying">आउटपुट पडताळणी…</string>
+
+    <string name="convert_result_verified_title">रूपांतरण पडताळले</string>
+    <string name="convert_result_saved_title">सेव्ह व पडताळले</string>
+    <string name="convert_result_verified_msg">पडताळलेली %1$s फाइल: %2$s. सेव्ह किंवा शेअरसाठी तयार.</string>
+    <string name="convert_metric_format">फॉरमॅट</string>
+    <string name="convert_metric_size">फाइल आकार</string>
+    <string name="convert_metric_dimensions">आकारमान</string>
+    <string name="convert_metric_delta_badge">आकार बदल: %s</string>
+
+    <string name="convert_discard_title">बदल रद्द करायचे?</string>
+    <string name="convert_discard_message">मागे गेल्यास सेव्ह न केलेला आउटपुट हटवला जाईल.</string>
+    <string name="convert_discard_confirm">काढून टाका</string>
+
+    <string name="convert_error_title">इमेज रूपांतरित होऊ शकली नाही</string>
+    <string name="convert_err_permission">या फोटोचा अॅक्सेस उपलब्ध नाही. कृपया पुन्हा निवडा.</string>
+    <string name="convert_err_unsupported">हा इमेज फॉरमॅट समर्थित नाही.</string>
+    <string name="convert_err_corrupted">ही फाइल खराब किंवा न वाचता येणारी दिसते.</string>
+    <string name="convert_err_empty">ही फाइल रिकामी (0 बाइट्स) आहे.</string>
+    <string name="convert_err_storage">पुरेसे स्टोरेज उपलब्ध नाही.</string>
+    <string name="convert_err_oom">या इमेजसाठी जास्त मेमरी लागली.</string>
+    <string name="convert_err_verification">रूपांतरित फाइल पडताळणीत अयशस्वी ठरली व हटवली गेली.</string>
+    <string name="convert_err_generic">रूपांतरणादरम्यान अडचण आली. कृपया पुन्हा प्रयत्न करा.</string>
+
+    <string name="convert_toast_saved_gallery">Pictures/PhotoUtility मध्ये सेव्ह केले</string>
+    <string name="convert_toast_saved_saf">फाइल सेव्ह झाली</string>
+    <string name="convert_toast_save_failed">फाइल सेव्ह झाली नाही.</string>
+    <string name="convert_toast_share_failed">शेअर शीट उघडली नाही.</string>
+    <string name="convert_toast_cancelled">रूपांतरण रद्द केले.</string>
+</resources>

@@ -1,0 +1,59 @@
+<resources>
+    <string name="convert_screen_title">फ़ॉर्मैट बदलें</string>
+    <string name="convert_pick_title">बदलने के लिए फ़ोटो चुनें</string>
+    <string name="convert_pick_subtitle">सत्यापित हेडर और डिकोड जांच के साथ JPEG, PNG और WebP के बीच सुरक्षित बदलें।</string>
+    <string name="convert_action_pick">फ़ोटो चुनें</string>
+    <string name="convert_action_pick_another">दूसरी फ़ोटो चुनें</string>
+    <string name="convert_action_process">%s में बदलें</string>
+    <string name="convert_action_save">गैलरी में सेव करें</string>
+    <string name="convert_action_save_as">इस रूप में सेव करें…</string>
+    <string name="convert_action_save_as_folder">अन्य स्थान पर सेव करें…</string>
+    <string name="convert_action_share">शेयर करें</string>
+    <string name="convert_action_adjust">दोबारा बदलें</string>
+
+    <string name="convert_section_target">लक्ष्य फ़ॉर्मैट</string>
+    <string name="convert_label_quality">गुणवत्ता</string>
+    <string name="convert_lossless_note">लॉसलेस एन्कोडिंग गुणवत्ता स्लाइडर के बिना हर पिक्सेल सुरक्षित रखती है।</string>
+    <string name="convert_webp_lossless_title">लॉसलेस WebP</string>
+    <string name="convert_webp_lossless_desc">सटीक पिक्सेल गुणवत्ता (लॉसी WebP से प्रायः बड़ी फ़ाइल)।</string>
+    <string name="convert_alpha_flatten_title">पारदर्शी पृष्ठभूमि मिली</string>
+    <string name="convert_alpha_flatten_desc">JPEG पारदर्शिता सपोर्ट नहीं करता। नीचे पृष्ठभूमि रंग चुनें:</string>
+    <string name="convert_alpha_preserved_title">पारदर्शिता सुरक्षित रहेगी</string>
+    <string name="convert_alpha_preserved_desc">%s पारदर्शिता सपोर्ट करता है और पारदर्शी हिस्से सुरक्षित रखेगा।</string>
+    <string name="convert_bg_white">सफ़ेद पृष्ठभूमि</string>
+    <string name="convert_bg_gray">हल्की ग्रे पृष्ठभूमि</string>
+    <string name="convert_bg_black">काली पृष्ठभूमि</string>
+
+    <string name="convert_stage_preparing">तैयारी हो रही है…</string>
+    <string name="convert_stage_decoding">सुरक्षित डिकोड…</string>
+    <string name="convert_stage_converting">फ़ॉर्मैट बदला जा रहा है…</string>
+    <string name="convert_stage_verifying">आउटपुट की जांच…</string>
+
+    <string name="convert_result_verified_title">रूपांतरण सत्यापित</string>
+    <string name="convert_result_saved_title">सेव व सत्यापित</string>
+    <string name="convert_result_verified_msg">सत्यापित %1$s फ़ाइल: %2$s। सेव या शेयर के लिए तैयार।</string>
+    <string name="convert_metric_format">फ़ॉर्मैट</string>
+    <string name="convert_metric_size">फ़ाइल आकार</string>
+    <string name="convert_metric_dimensions">आयाम</string>
+    <string name="convert_metric_delta_badge">आकार परिवर्तन: %s</string>
+
+    <string name="convert_discard_title">बदलाव छोड़ें?</string>
+    <string name="convert_discard_message">वापस जाने पर बिना सेव किया आउटपुट हट जाएगा।</string>
+    <string name="convert_discard_confirm">छोड़ें</string>
+
+    <string name="convert_error_title">इमेज कन्वर्ट नहीं हो सकी</string>
+    <string name="convert_err_permission">इस फ़ोटो की अनुमति अब उपलब्ध नहीं है। कृपया दोबारा चुनें।</string>
+    <string name="convert_err_unsupported">यह इमेज फ़ॉर्मैट समर्थित नहीं है।</string>
+    <string name="convert_err_corrupted">यह फ़ाइल खराब या अपठनीय है।</string>
+    <string name="convert_err_empty">यह फ़ाइल खाली (0 बाइट) है।</string>
+    <string name="convert_err_storage">पर्याप्त स्टोरेज उपलब्ध नहीं है।</string>
+    <string name="convert_err_oom">इस इमेज में बहुत अधिक मेमोरी लगी।</string>
+    <string name="convert_err_verification">कन्वर्ट की गई फ़ाइल जांच में विफल रही और हटा दी गई।</string>
+    <string name="convert_err_generic">रूपांतरण में समस्या आई। कृपया पुनः प्रयास करें।</string>
+
+    <string name="convert_toast_saved_gallery">Pictures/PhotoUtility में सेव किया गया</string>
+    <string name="convert_toast_saved_saf">फ़ाइल सेव की गई</string>
+    <string name="convert_toast_save_failed">फ़ाइल सेव नहीं हो सकी।</string>
+    <string name="convert_toast_share_failed">शेयर शीट नहीं खुल सकी।</string>
+    <string name="convert_toast_cancelled">रूपांतरण रद्द किया गया।</string>
+</resources>

@@ -1,0 +1,91 @@
+<resources>
+    <string name="compress_screen_title">आकारानुसार कॉम्प्रेस करा</string>
+    <string name="compress_cd_kb_info">KB आकार मर्यादा कशी काम करते</string>
+    <string name="compress_kb_info_title">1 KB = 1,000 बाइट्स का?</string>
+    <string name="compress_kb_info_body">काही पोर्टल 1 KB = 1,000 बाइट्स तर काही 1,024 बाइट्स तपासतात. डीफॉल्टप्रमाणे 1,000 बाइट्सची काटेकोर मर्यादा ठेवल्यास तुमची फाइल दोन्ही तपासण्यांमध्ये उत्तीर्ण होते. सेटिंग्जमध्ये हे बदलता येते.</string>
+
+    <string name="compress_pick_title">कॉम्प्रेस करण्यासाठी फोटो निवडा</string>
+    <string name="compress_pick_subtitle">लक्ष्य KB/MB आकार भरा आणि सेव्ह करण्यापूर्वी वास्तविक फाइल आकार पडताळा.</string>
+    <string name="compress_action_pick">फोटो निवडा</string>
+    <string name="compress_action_pick_another">दुसरा फोटो निवडा</string>
+    <string name="compress_action_process">कॉम्प्रेस करा व तपासा</string>
+    <string name="compress_action_save">गॅलरीत सेव्ह करा</string>
+    <string name="compress_action_save_as">म्हणून सेव्ह करा…</string>
+    <string name="compress_action_save_as_folder">इतर ठिकाणी सेव्ह करा…</string>
+    <string name="compress_action_share">शेअर करा</string>
+    <string name="compress_action_adjust">सेटिंग्ज बदला</string>
+    <string name="compress_action_switch_jpeg">JPEG निवडा</string>
+    <string name="compress_action_switch_webp">WebP निवडा</string>
+    <string name="compress_action_enable_downscale_retry">आकारमान कमी करण्याची परवानगी देऊन पुन्हा करा</string>
+
+    <string name="compress_loading_metadata">इमेज माहिती वाचत आहे…</string>
+    <string name="compress_mode_target_size">लक्ष्य आकार</string>
+    <string name="compress_mode_quality">गुणवत्ता %</string>
+    <string name="compress_section_target">कमाल फाइल आकार</string>
+    <string name="compress_label_max_size">कमाल लक्ष्य</string>
+    <string name="compress_label_quality">गुणवत्ता</string>
+    <string name="compress_label_min_quality">किमान स्वीकारार्ह गुणवत्ता</string>
+    <string name="compress_toggle_downscale_title">गरज असल्यास आकारमान कमी करा</string>
+    <string name="compress_toggle_downscale_desc">फक्त गुणवत्तेने मर्यादा गाठता न आल्यासच रुंदी व उंची कमी करते.</string>
+
+    <string name="compress_section_format">आउटपुट फॉरमॅट</string>
+    <string name="compress_png_warning_title">लहान KB लक्ष्यासाठी PNG योग्य नाही</string>
+    <string name="compress_png_warning_message">PNG लॉसलेस असल्यामुळे फोटो मोठे राहतात. खात्रीशीर KB कॉम्प्रेशनसाठी JPEG किंवा WebP निवडा.</string>
+    <string name="compress_alpha_flatten_label">JPEG पारदर्शकता सपोर्ट करत नाही. पार्श्वभूमी रंग निवडा:</string>
+    <string name="compress_bg_white">पांढरी पार्श्वभूमी</string>
+    <string name="compress_bg_gray">फिकट राखाडी पार्श्वभूमी</string>
+    <string name="compress_bg_black">काळी पार्श्वभूमी</string>
+
+    <string name="compress_stage_preparing">तयारी सुरू आहे…</string>
+    <string name="compress_stage_decoding">सुरक्षित डिकोड…</string>
+    <string name="compress_stage_searching">आउटपुट आकार मोजत आहे…</string>
+    <string name="compress_stage_verifying">अंतिम फाइल पडताळणी…</string>
+    <string name="compress_processing_hint">प्रत्येक प्रयत्न वास्तविक एन्कोडेड फाइलवरून मोजला जातो.</string>
+    <string name="compress_attempt_detail">प्रयत्न %1$d • मोजलेला: %2$s</string>
+
+    <string name="compress_result_achieved_title">लक्ष्य पूर्ण व पडताळले</string>
+    <string name="compress_result_saved_title">सेव्ह व पडताळले</string>
+    <string name="compress_result_achieved_msg">मोजलेला %1$s ≤ %2$s (गुणवत्ता %3$d%%, मूळ आकारमान कायम).</string>
+    <string name="compress_result_achieved_scaled_msg">मोजलेला %1$s ≤ %2$s (गुणवत्ता %3$d%%, मर्यादेसाठी आकारमान कमी केले).</string>
+    <string name="compress_result_quality_msg">मोजलेला %1$s (गुणवत्ता %2$d%%). सेव्ह किंवा शेअरसाठी तयार.</string>
+    <string name="compress_result_under_title">आधीच लक्ष्यापेक्षा लहान</string>
+    <string name="compress_result_under_msg">फाइल आधीच %1$s आहे (%2$s मर्यादेखाली). आकार न वाढवता उच्च गुणवत्ता ठेवली.</string>
+    <string name="compress_result_not_reached_title">लक्ष्य गाठता आले नाही</string>
+    <string name="compress_result_not_reached_msg">सर्वोत्तम पडताळलेली फाइल %1$s आहे (लक्ष्य %2$s होते). %3$s</string>
+
+    <string name="compress_reason_lossless">PNG लॉसलेस आहे व गुणवत्ता कमी करत नाही.</string>
+    <string name="compress_reason_quality_floor">आकारमान न घटवता किमान गुणवत्ता मर्यादा गाठली.</string>
+    <string name="compress_reason_dim_floor">किमान सुरक्षित गुणवत्ता व आकारमान मर्यादा गाठली.</string>
+    <string name="compress_reason_budget">मर्यादा गाठण्यापूर्वी सुरक्षित शोध मर्यादा संपली.</string>
+
+    <string name="compress_metric_size">फाइल आकार</string>
+    <string name="compress_metric_dimensions">आकारमान</string>
+    <string name="compress_metric_format">फॉरमॅट</string>
+    <string name="compress_metric_attempts">मोजलेले प्रयत्न</string>
+    <string name="compress_metric_delta_badge">आकार बदल: %s</string>
+
+    <string name="compress_discard_title">बदल रद्द करायचे?</string>
+    <string name="compress_discard_message">मागे गेल्यास सेव्ह न केलेला कॉम्प्रेस्ड आउटपुट आणि तात्पुरत्या फाइल्स हटवल्या जातील.</string>
+    <string name="compress_discard_confirm">काढून टाका</string>
+
+    <string name="compress_val_empty">आकार मर्यादा भरा</string>
+    <string name="compress_val_not_number">वैध संख्या भरा</string>
+    <string name="compress_val_too_small">किमान लक्ष्य 2 KB आहे</string>
+    <string name="compress_val_too_large">कमाल लक्ष्य 50 MB आहे</string>
+
+    <string name="compress_error_title">इमेज कॉम्प्रेस होऊ शकली नाही</string>
+    <string name="compress_err_permission">या फोटोचा अॅक्सेस उपलब्ध नाही. कृपया पुन्हा निवडा.</string>
+    <string name="compress_err_unsupported">हा इमेज फॉरमॅट समर्थित नाही.</string>
+    <string name="compress_err_corrupted">ही फाइल खराब किंवा न वाचता येणारी दिसते.</string>
+    <string name="compress_err_empty">ही फाइल रिकामी (0 बाइट्स) आहे.</string>
+    <string name="compress_err_storage">या इमेजसाठी पुरेसे मोकळे स्टोरेज उपलब्ध नाही.</string>
+    <string name="compress_err_oom">मेमरी अपुरी पडली. कृपया लहान फोटो निवडा.</string>
+    <string name="compress_err_verification">आउटपुट फाइल पडताळणीत अयशस्वी ठरली आणि हटवली गेली.</string>
+    <string name="compress_err_generic">कॉम्प्रेशन दरम्यान अडचण आली. कृपया पुन्हा प्रयत्न करा.</string>
+
+    <string name="compress_toast_saved_gallery">Pictures/PhotoUtility मध्ये सेव्ह केले</string>
+    <string name="compress_toast_saved_saf">फाइल सेव्ह झाली</string>
+    <string name="compress_toast_save_failed">फाइल सेव्ह झाली नाही. स्टोरेज तपासा.</string>
+    <string name="compress_toast_share_failed">या डिव्हाइसवर शेअर शीट उघडली नाही.</string>
+    <string name="compress_toast_cancelled">कॉम्प्रेशन रद्द केले आणि तात्पुरत्या फाइल्स साफ केल्या.</string>
+</resources>

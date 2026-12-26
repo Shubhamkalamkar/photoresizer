@@ -1,0 +1,35 @@
+<resources>
+    <string name="presets_screen_title">प्रीसेट व चेकर</string>
+    <string name="presets_disclaimer_title">फक्त टेम्पलेट, अधिकृत मान्यता नाही</string>
+    <string name="presets_disclaimer_body">हे टेम्पलेट केवळ सामान्य आकार दर्शवतात व कोणत्याही सरकारी किंवा परीक्षा पोर्टलच्या मान्यतेचा दावा करत नाहीत. अपलोडपूर्वी अधिकृत नियम नक्की तपासा.</string>
+    <string name="presets_checker_title">आवश्यकता चेकर</string>
+    <string name="presets_checker_custom_mode">कस्टम मर्यादा भरा किंवा खालील टेम्पलेट निवडा</string>
+    <string name="presets_label_w">रुंदी</string>
+    <string name="presets_label_h">उंची</string>
+    <string name="presets_label_max_kb">कमाल आकार</string>
+    <string name="presets_format_any">कोणताही फॉरमॅट</string>
+    <string name="presets_action_pick_check">तपासणीसाठी इमेज निवडा</string>
+    <string name="presets_action_pick_another">दुसरी इमेज तपासा</string>
+    <string name="presets_action_fix_compress">कॉम्प्रेस करा</string>
+    <string name="presets_action_fix_resize">रीसाइझ करा</string>
+    <string name="presets_check_err_title">इमेज वाचता आली नाही</string>
+    <string name="presets_check_err_msg">कृपया वैध JPEG, PNG किंवा WebP फाइल निवडा.</string>
+    <string name="presets_check_dim">पिक्सेल</string>
+    <string name="presets_check_size">फाइल आकार</string>
+    <string name="presets_check_format">फॉरमॅट</string>
+    <string name="presets_status_pass">पास</string>
+    <string name="presets_status_fail">फेल</string>
+    <string name="presets_search_hint">टेम्पलेट किंवा क्षेत्र शोधा</string>
+    <string name="presets_cat_all">सर्व</string>
+    <string name="presets_cat_forms">फॉर्म टेम्पलेट</string>
+    <string name="presets_cat_documents">दस्तऐवज</string>
+    <string name="presets_cat_social">सोशल</string>
+    <string name="presets_cat_common">सामान्य</string>
+    <string name="presets_empty_title">जुळणारा टेम्पलेट नाही</string>
+    <string name="presets_empty_msg">दुसरा शब्द शोधा किंवा वर कस्टम मर्यादा भरा.</string>
+    <string name="presets_badge_verified">पडताळलेले %s</string>
+    <string name="presets_badge_reverify">पुन्हा पडताळणी आवश्यक</string>
+    <string name="presets_badge_generic">सामान्य टेम्पलेट</string>
+    <string name="presets_badge_custom">कस्टम</string>
+    <string name="presets_catalog_meta">कॅटलॉग v%1$s • अपडेट %2$s</string>
+</resources>

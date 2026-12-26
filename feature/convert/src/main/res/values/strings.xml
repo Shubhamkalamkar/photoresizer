@@ -1,0 +1,59 @@
+<resources>
+    <string name="convert_screen_title">Convert Format</string>
+    <string name="convert_pick_title">Choose a photo to convert</string>
+    <string name="convert_pick_subtitle">Switch cleanly between JPEG, PNG, and WebP with verified headers and decode checks.</string>
+    <string name="convert_action_pick">Choose photo</string>
+    <string name="convert_action_pick_another">Choose another photo</string>
+    <string name="convert_action_process">Convert to %s</string>
+    <string name="convert_action_save">Save to Gallery</string>
+    <string name="convert_action_save_as">Save as…</string>
+    <string name="convert_action_save_as_folder">Save to another location…</string>
+    <string name="convert_action_share">Share</string>
+    <string name="convert_action_adjust">Convert again</string>
+
+    <string name="convert_section_target">Target format</string>
+    <string name="convert_label_quality">Quality</string>
+    <string name="convert_lossless_note">Lossless encoding preserves every pixel without a quality slider.</string>
+    <string name="convert_webp_lossless_title">Lossless WebP</string>
+    <string name="convert_webp_lossless_desc">Exact pixel fidelity (usually larger than lossy WebP).</string>
+    <string name="convert_alpha_flatten_title">Transparent background detected</string>
+    <string name="convert_alpha_flatten_desc">JPEG does not support transparency. Choose a background color below:</string>
+    <string name="convert_alpha_preserved_title">Transparency preserved</string>
+    <string name="convert_alpha_preserved_desc">%s supports alpha transparency and will keep transparent areas intact.</string>
+    <string name="convert_bg_white">White background</string>
+    <string name="convert_bg_gray">Light gray background</string>
+    <string name="convert_bg_black">Black background</string>
+
+    <string name="convert_stage_preparing">Preparing…</string>
+    <string name="convert_stage_decoding">Decoding safely…</string>
+    <string name="convert_stage_converting">Converting format…</string>
+    <string name="convert_stage_verifying">Verifying output file…</string>
+
+    <string name="convert_result_verified_title">Conversion verified</string>
+    <string name="convert_result_saved_title">Saved &amp; verified</string>
+    <string name="convert_result_verified_msg">Verified %1$s file: %2$s. Ready to save or share.</string>
+    <string name="convert_metric_format">Format</string>
+    <string name="convert_metric_size">File size</string>
+    <string name="convert_metric_dimensions">Dimensions</string>
+    <string name="convert_metric_delta_badge">Size change: %s</string>
+
+    <string name="convert_discard_title">Discard changes?</string>
+    <string name="convert_discard_message">Going back will remove your unsaved converted output.</string>
+    <string name="convert_discard_confirm">Discard</string>
+
+    <string name="convert_error_title">Could not convert image</string>
+    <string name="convert_err_permission">Access to this photo is no longer available. Please pick it again.</string>
+    <string name="convert_err_unsupported">This image format is not supported.</string>
+    <string name="convert_err_corrupted">This file appears damaged or unreadable.</string>
+    <string name="convert_err_empty">This file is empty (0 bytes).</string>
+    <string name="convert_err_storage">Not enough free storage space to convert this image safely.</string>
+    <string name="convert_err_oom">This image required too much memory.</string>
+    <string name="convert_err_verification">The converted file failed safety verification and was discarded.</string>
+    <string name="convert_err_generic">Something went wrong while converting. Please try again.</string>
+
+    <string name="convert_toast_saved_gallery">Saved to Pictures/PhotoUtility</string>
+    <string name="convert_toast_saved_saf">File saved</string>
+    <string name="convert_toast_save_failed">Could not save file. Please retry.</string>
+    <string name="convert_toast_share_failed">Could not open share sheet on this device.</string>
+    <string name="convert_toast_cancelled">Conversion cancelled and temporary files removed.</string>
+</resources>

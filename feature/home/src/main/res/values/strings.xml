@@ -1,0 +1,58 @@
+<resources>
+    <string name="onboarding_skip">Skip</string>
+    <string name="onboarding_title">Exact sizes.\nZero uploads.</string>
+    <string name="onboarding_subtitle">Resize, compress to a target KB or MB limit, convert formats, and prepare images right on your phone.</string>
+    <string name="onboarding_point_verified_title">Measured output before you save</string>
+    <string name="onboarding_point_verified_desc">Every processed file is checked for real bytes, dimensions, format, and decode validity.</string>
+    <string name="onboarding_point_private_title">Offline-first and private</string>
+    <string name="onboarding_point_private_desc">No account required and no broad gallery permissions. Your photos stay on your device.</string>
+    <string name="onboarding_point_fast_title">Built for strict form limits</string>
+    <string name="onboarding_point_fast_desc">Quick KB/MB compression with honest trade-offs when a target cannot be reached cleanly.</string>
+    <string name="onboarding_choose_language">Choose language</string>
+    <string name="onboarding_get_started">Get started</string>
+
+    <string name="home_title">Photo Utility</string>
+    <string name="home_privacy_pill">On-device • Offline • No uploads</string>
+    <string name="home_recovery_title">Previous task was interrupted</string>
+    <string name="home_recovery_message">Temporary files were cleaned up automatically. You can safely start again.</string>
+    <string name="home_section_core_tools">More tools</string>
+    <string name="home_section_utilities">Library &amp; preferences</string>
+    <string name="home_section_recent">Recent activity</string>
+    <string name="home_recent_empty_title">No processed images yet</string>
+    <string name="home_recent_empty_message">Only task metadata is saved locally here—never copies of your photos.</string>
+    <string name="home_recent_generic_task">Image task</string>
+
+    <string name="tool_compress_title">Compress to Size</string>
+    <string name="tool_compress_subtitle">Hit an exact KB or MB limit with verified output bytes</string>
+    <string name="tool_compress_badge">VERIFIED</string>
+    <string name="tool_compress_cta">Compress photo</string>
+
+    <string name="tool_resize_title">Resize Pixels</string>
+    <string name="tool_resize_subtitle">Set exact width &amp; height with aspect lock</string>
+
+    <string name="tool_convert_title">Convert Format</string>
+    <string name="tool_convert_subtitle">Switch JPEG, PNG &amp; WebP safely</string>
+
+    <string name="tool_edit_title">Crop, Rotate &amp; Flip</string>
+    <string name="tool_edit_subtitle">Adjust framing with EXIF orientation handled cleanly</string>
+
+    <string name="tool_presets_title">Requirement Presets</string>
+    <string name="tool_presets_subtitle">Common size templates &amp; custom checks</string>
+
+    <string name="tool_history_title">Recent History</string>
+    <string name="tool_history_subtitle">Metadata-only activity log</string>
+
+    <string name="tool_settings_title">Settings</string>
+    <string name="tool_settings_subtitle">Language, theme, defaults &amp; privacy</string>
+
+    <string name="status_completed">Done</string>
+    <string name="status_interrupted">Interrupted</string>
+    <string name="status_cancelled">Cancelled</string>
+    <string name="status_failed">Failed</string>
+    <string name="status_other">Saved</string>
+
+    <plurals name="home_view_recent_count">
+        <item quantity="one">View (%d)</item>
+        <item quantity="other">View all (%d)</item>
+    </plurals>
+</resources>

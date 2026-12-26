@@ -1,0 +1,4 @@
+<resources>
+    <string name="media_share_chooser_title">Share processed image</string>
+    <string name="media_default_display_name">image</string>
+</resources>

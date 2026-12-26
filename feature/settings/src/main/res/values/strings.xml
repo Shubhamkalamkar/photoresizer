@@ -1,0 +1,32 @@
+<resources>
+    <string name="settings_screen_title">Settings</string>
+    <string name="settings_section_language">Language</string>
+    <string name="settings_section_appearance">Appearance</string>
+    <string name="settings_theme_system">System</string>
+    <string name="settings_theme_light">Light</string>
+    <string name="settings_theme_dark">Dark</string>
+    <string name="settings_dynamic_color_title">Dynamic colors</string>
+    <string name="settings_dynamic_color_desc">Match accent colors with your Android wallpaper (Android 12+).</string>
+
+    <string name="settings_section_defaults">Processing defaults</string>
+    <string name="settings_default_format">Default output format</string>
+    <string name="settings_default_quality">Default JPEG / WebP quality</string>
+    <string name="settings_kb_standard_label">File size unit standard</string>
+    <string name="settings_kb_1000">1 KB = 1,000 B</string>
+    <string name="settings_kb_1024">1 KB = 1,024 B</string>
+    <string name="settings_kb_standard_hint">1,000 B is recommended because files pass both 1,000-byte and 1,024-byte portal validators.</string>
+
+    <string name="settings_section_privacy_about">Privacy &amp; about</string>
+    <string name="settings_action_privacy_policy">Privacy &amp; local processing</string>
+    <string name="settings_action_licenses">Open-source libraries</string>
+    <string name="settings_action_feedback">Send feedback</string>
+    <string name="settings_feedback_subject">Photo &amp; Document Utility v%s feedback</string>
+    <string name="settings_feedback_unavailable">No email app found on this device.</string>
+    <string name="settings_version_label">Version %s • Ad-free offline MVP</string>
+
+    <string name="settings_privacy_sheet_title">Your privacy</string>
+    <string name="settings_privacy_sheet_body">All image resizing, target-size compression, format conversion, and cropping happen 100% locally on your device. This build has no account system, no cloud uploads, no ads, no analytics SDKs, no internet permission, and no broad gallery permissions. Images are accessed only when you choose them through Android Photo Picker or save them via MediaStore/SAF. History stores lightweight metadata only and can be cleared anytime.</string>
+
+    <string name="settings_licenses_title">Open-source libraries</string>
+    <string name="settings_licenses_body">Built with Kotlin, Jetpack Compose, Material 3, AndroidX (Core, AppCompat, Activity, Lifecycle, Navigation, DataStore, ExifInterface), Koin, Kotlinx Coroutines, and Kotlinx Serialization (all Apache License 2.0).</string>
+</resources>

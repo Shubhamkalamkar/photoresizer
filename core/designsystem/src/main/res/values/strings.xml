@@ -1,0 +1,16 @@
+<resources>
+    <string name="ds_cd_navigate_back">Navigate back</string>
+    <string name="ds_action_cancel">Cancel</string>
+    <string name="ds_action_dismiss">Dismiss</string>
+    <string name="ds_action_change">Change</string>
+    <string name="ds_action_got_it">Got it</string>
+    <string name="ds_action_keep_editing">Keep editing</string>
+    <string name="ds_state_cancelling">Cancelling and cleaning up…</string>
+    <string name="ds_label_metric">Detail</string>
+    <string name="ds_label_original">Original</string>
+    <string name="ds_label_output">Output</string>
+    <string name="ds_preview_split">Compare</string>
+    <string name="ds_preview_split_state">Original visible: %d%%</string>
+    <string name="ds_cd_preview_original">Original image preview</string>
+    <string name="ds_cd_preview_output">Processed output image preview</string>
+</resources>

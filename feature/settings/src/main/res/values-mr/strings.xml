@@ -1,0 +1,32 @@
+<resources>
+    <string name="settings_screen_title">सेटिंग्ज</string>
+    <string name="settings_section_language">भाषा</string>
+    <string name="settings_section_appearance">स्वरूप</string>
+    <string name="settings_theme_system">सिस्टम</string>
+    <string name="settings_theme_light">लाइट</string>
+    <string name="settings_theme_dark">डार्क</string>
+    <string name="settings_dynamic_color_title">डायनॅमिक रंग</string>
+    <string name="settings_dynamic_color_desc">वॉलपेपरनुसार रंग जुळवा (Android 12+).</string>
+
+    <string name="settings_section_defaults">प्रक्रिया डीफॉल्ट</string>
+    <string name="settings_default_format">डीफॉल्ट आउटपुट फॉरमॅट</string>
+    <string name="settings_default_quality">डीफॉल्ट JPEG / WebP गुणवत्ता</string>
+    <string name="settings_kb_standard_label">फाइल आकार एकक मानक</string>
+    <string name="settings_kb_1000">1 KB = 1,000 B</string>
+    <string name="settings_kb_1024">1 KB = 1,024 B</string>
+    <string name="settings_kb_standard_hint">1,000 B शिफारस केले जाते कारण त्यामुळे फाइल दोन्ही प्रकारच्या पोर्टल तपासण्यांत उत्तीर्ण होते.</string>
+
+    <string name="settings_section_privacy_about">गोपनीयता व माहिती</string>
+    <string name="settings_action_privacy_policy">गोपनीयता आणि स्थानिक प्रक्रिया</string>
+    <string name="settings_action_licenses">ओपन-सोर्स लायब्ररीज</string>
+    <string name="settings_action_feedback">अभिप्राय पाठवा</string>
+    <string name="settings_feedback_subject">फोटो आणि दस्तऐवज युटिलिटी v%s अभिप्राय</string>
+    <string name="settings_feedback_unavailable">या डिव्हाइसवर ईमेल अॅप आढळले नाही.</string>
+    <string name="settings_version_label">आवृत्ती %s • जाहिरात-मुक्त ऑफलाइन MVP</string>
+
+    <string name="settings_privacy_sheet_title">तुमची गोपनीयता</string>
+    <string name="settings_privacy_sheet_body">सर्व रीसाइझ, कॉम्प्रेशन, फॉरमॅट रूपांतरण व क्रॉप 100% तुमच्या डिव्हाइसवरच होतात. या बिल्डमध्ये खाते, क्लाउड अपलोड, जाहिराती, अॅनालिटिक्स, इंटरनेट परवानगी किंवा संपूर्ण गॅलरीची परवानगी नाही. इतिहासात फक्त मेटाडेटा जतन होतो.</string>
+
+    <string name="settings_licenses_title">ओपन-सोर्स लायब्ररीज</string>
+    <string name="settings_licenses_body">Kotlin, Jetpack Compose, Material 3, AndroidX (Core, AppCompat, Activity, Lifecycle, Navigation, DataStore, ExifInterface), Koin, Kotlinx Coroutines व Kotlinx Serialization (Apache License 2.0).</string>
+</resources>

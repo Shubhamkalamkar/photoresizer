@@ -1,0 +1,76 @@
+<resources>
+    <string name="resize_screen_title">Resize Pixels</string>
+    <string name="resize_pick_title">Choose a photo to resize</string>
+    <string name="resize_pick_subtitle">Select one image using Android Photo Picker. No gallery permission is requested.</string>
+    <string name="resize_action_pick">Choose photo</string>
+    <string name="resize_action_pick_another">Choose another photo</string>
+    <string name="resize_action_process">Resize &amp; verify</string>
+    <string name="resize_action_save">Save to Gallery</string>
+    <string name="resize_action_save_as">Save as…</string>
+    <string name="resize_action_save_as_folder">Save to another location…</string>
+    <string name="resize_action_share">Share</string>
+    <string name="resize_action_adjust">Adjust settings</string>
+
+    <string name="resize_loading_metadata">Reading image details…</string>
+    <string name="resize_section_dimensions">Target dimensions</string>
+    <string name="resize_label_width">Width</string>
+    <string name="resize_label_height">Height</string>
+    <string name="resize_cd_toggle_aspect_lock">Toggle aspect ratio lock</string>
+    <string name="resize_cd_aspect_locked">Aspect ratio locked</string>
+    <string name="resize_cd_aspect_unlocked">Aspect ratio unlocked</string>
+    <string name="resize_stretch_warning_title">Image proportions changed</string>
+    <string name="resize_stretch_warning_message">Aspect ratio is unlocked and the new dimensions differ noticeably, which will stretch the image.</string>
+
+    <string name="resize_section_format">Output format</string>
+    <string name="resize_label_quality">Quality</string>
+    <string name="resize_png_lossless_note">PNG is lossless and preserves transparency. Use JPEG or WebP for smaller photo files.</string>
+    <string name="resize_alpha_flatten_label">JPEG does not support transparency. Choose background fill:</string>
+    <string name="resize_bg_white">White background</string>
+    <string name="resize_bg_gray">Light gray background</string>
+    <string name="resize_bg_black">Black background</string>
+
+    <string name="resize_section_resampling">Scaling quality</string>
+    <string name="resize_resampling_high_quality">Sharp (progressive)</string>
+    <string name="resize_resampling_standard">Fast (standard)</string>
+
+    <string name="resize_stage_preparing">Preparing…</string>
+    <string name="resize_stage_decoding">Decoding safely…</string>
+    <string name="resize_stage_resizing">Resizing image…</string>
+    <string name="resize_stage_encoding">Encoding output…</string>
+    <string name="resize_stage_verifying">Verifying output file…</string>
+    <string name="resize_processing_hint">Large images may take a few seconds on-device.</string>
+
+    <string name="resize_result_verified_title">Output verified</string>
+    <string name="resize_result_saved_title">Saved &amp; verified</string>
+    <string name="resize_result_verified_message">Measured file: %1$s • %2$s. Ready to save or share.</string>
+    <string name="resize_metric_size">File size</string>
+    <string name="resize_metric_dimensions">Dimensions</string>
+    <string name="resize_metric_format">Format</string>
+    <string name="resize_metric_delta_badge">Size change: %s</string>
+
+    <string name="resize_discard_title">Discard changes?</string>
+    <string name="resize_discard_message">Going back will remove your unsaved resized output and temporary files.</string>
+    <string name="resize_discard_confirm">Discard</string>
+
+    <string name="resize_val_empty">Enter a value</string>
+    <string name="resize_val_not_number">Enter digits only</string>
+    <string name="resize_val_too_small">Minimum is 16 px</string>
+    <string name="resize_val_too_large">Maximum is 12,000 px</string>
+    <string name="resize_val_max_pixels">Total pixels exceed safe limit (48 MP)</string>
+
+    <string name="resize_error_title">Could not process image</string>
+    <string name="resize_err_permission">Access to this photo is no longer available. Please pick it again.</string>
+    <string name="resize_err_unsupported">This image format is not supported.</string>
+    <string name="resize_err_corrupted">This file appears damaged or unreadable.</string>
+    <string name="resize_err_empty">This file is empty (0 bytes).</string>
+    <string name="resize_err_storage">Not enough free storage space to process this image safely.</string>
+    <string name="resize_err_oom">This image required too much memory. Try smaller output dimensions.</string>
+    <string name="resize_err_verification">The output file failed safety verification and was discarded.</string>
+    <string name="resize_err_generic">Something went wrong while processing this image. Please try again.</string>
+
+    <string name="resize_toast_saved_gallery">Saved to Pictures/PhotoUtility</string>
+    <string name="resize_toast_saved_saf">File saved</string>
+    <string name="resize_toast_save_failed">Could not save file. Please check available storage and retry.</string>
+    <string name="resize_toast_share_failed">Could not open share sheet on this device.</string>
+    <string name="resize_toast_cancelled">Resize cancelled and temporary files removed.</string>
+</resources>

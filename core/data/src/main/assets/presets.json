@@ -1,0 +1,149 @@
+{
+  "catalogSchemaVersion": 1,
+  "catalogVersion": "2026.12.1",
+  "generatedAt": "2026-12-26",
+  "presets": [
+    {
+      "id": "generic_form_photo_50kb",
+      "labels": {
+        "en": "Common Form Photo Template (50 KB)",
+        "hi": "सामान्य फ़ॉर्म फ़ोटो टेम्पलेट (50 KB)",
+        "mr": "सामान्य फॉर्म फोटो टेम्पलेट (50 KB)"
+      },
+      "category": "FORMS",
+      "region": "IN",
+      "widthPx": 200,
+      "heightPx": 230,
+      "aspectRatio": "20:23",
+      "maxBytes": 50000,
+      "allowedFormats": ["JPEG"],
+      "backgroundRequirement": "Light / plain background recommended",
+      "sourceType": "GENERIC_PLATFORM",
+      "version": "1.0.0",
+      "disclaimerKey": "generic_portal_disclaimer"
+    },
+    {
+      "id": "generic_signature_20kb",
+      "labels": {
+        "en": "Common Signature Strip Template (20 KB)",
+        "hi": "सामान्य हस्ताक्षर टेम्पलेट (20 KB)",
+        "mr": "सामान्य स्वाक्षरी टेम्पलेट (20 KB)"
+      },
+      "category": "FORMS",
+      "region": "IN",
+      "widthPx": 140,
+      "heightPx": 60,
+      "aspectRatio": "7:3",
+      "maxBytes": 20000,
+      "allowedFormats": ["JPEG"],
+      "backgroundRequirement": "White paper / dark ink recommended",
+      "sourceType": "GENERIC_PLATFORM",
+      "version": "1.0.0",
+      "disclaimerKey": "generic_portal_disclaimer"
+    },
+    {
+      "id": "generic_document_scan_a4_300kb",
+      "labels": {
+        "en": "A4 Document Scan (150 DPI, 300 KB)",
+        "hi": "A4 दस्तावेज़ स्कैन (150 DPI, 300 KB)",
+        "mr": "A4 दस्तऐवज स्कॅन (150 DPI, 300 KB)"
+      },
+      "category": "DOCUMENTS",
+      "region": "GLOBAL",
+      "widthPx": 1240,
+      "heightPx": 1754,
+      "aspectRatio": "1:1.41",
+      "maxBytes": 300000,
+      "allowedFormats": ["JPEG", "WEBP"],
+      "printWidthMm": 210.0,
+      "printHeightMm": 297.0,
+      "dpiHint": 150,
+      "sourceType": "GENERIC_PLATFORM",
+      "version": "1.0.0",
+      "disclaimerKey": "generic_template_disclaimer"
+    },
+    {
+      "id": "social_square_1080",
+      "labels": {
+        "en": "Square Post / Profile (1080×1080)",
+        "hi": "स्क्वायर पोस्ट / प्रोफ़ाइल (1080×1080)",
+        "mr": "चौरस पोस्ट / प्रोफाइल (1080×1080)"
+      },
+      "category": "SOCIAL",
+      "region": "GLOBAL",
+      "widthPx": 1080,
+      "heightPx": 1080,
+      "aspectRatio": "1:1",
+      "allowedFormats": ["JPEG", "PNG", "WEBP"],
+      "sourceType": "SOCIAL",
+      "version": "1.0.0",
+      "disclaimerKey": "generic_template_disclaimer"
+    },
+    {
+      "id": "social_story_1080x1920",
+      "labels": {
+        "en": "Vertical Story / Reel (1080×1920)",
+        "hi": "वर्टिकल स्टोरी / रील (1080×1920)",
+        "mr": "उभी स्टोरी / रील (1080×1920)"
+      },
+      "category": "SOCIAL",
+      "region": "GLOBAL",
+      "widthPx": 1080,
+      "heightPx": 1920,
+      "aspectRatio": "9:16",
+      "allowedFormats": ["JPEG", "PNG", "WEBP"],
+      "sourceType": "SOCIAL",
+      "version": "1.0.0",
+      "disclaimerKey": "generic_template_disclaimer"
+    },
+    {
+      "id": "common_hd_1280x720",
+      "labels": {
+        "en": "HD Landscape (1280×720)",
+        "hi": "HD लैंडस्केप (1280×720)",
+        "mr": "HD लँडस्केप (1280×720)"
+      },
+      "category": "COMMON",
+      "region": "GLOBAL",
+      "widthPx": 1280,
+      "heightPx": 720,
+      "aspectRatio": "16:9",
+      "allowedFormats": ["JPEG", "PNG", "WEBP"],
+      "sourceType": "GENERIC_PLATFORM",
+      "version": "1.0.0",
+      "disclaimerKey": "generic_template_disclaimer"
+    },
+    {
+      "id": "common_fhd_1920x1080",
+      "labels": {
+        "en": "Full HD Landscape (1920×1080)",
+        "hi": "फुल HD लैंडस्केप (1920×1080)",
+        "mr": "फुल HD लँडस्केप (1920×1080)"
+      },
+      "category": "COMMON",
+      "region": "GLOBAL",
+      "widthPx": 1920,
+      "heightPx": 1080,
+      "aspectRatio": "16:9",
+      "allowedFormats": ["JPEG", "PNG", "WEBP"],
+      "sourceType": "GENERIC_PLATFORM",
+      "version": "1.0.0",
+      "disclaimerKey": "generic_template_disclaimer"
+    },
+    {
+      "id": "common_email_200kb",
+      "labels": {
+        "en": "Email-Friendly Photo (200 KB)",
+        "hi": "ईमेल के लिए फ़ोटो (200 KB)",
+        "mr": "ईमेलसाठी फोटो (200 KB)"
+      },
+      "category": "COMMON",
+      "region": "GLOBAL",
+      "maxBytes": 200000,
+      "allowedFormats": ["JPEG", "WEBP"],
+      "sourceType": "GENERIC_PLATFORM",
+      "version": "1.0.0",
+      "disclaimerKey": "generic_template_disclaimer"
+    }
+  ]
+}

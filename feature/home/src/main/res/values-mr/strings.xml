@@ -1,0 +1,58 @@
+<resources>
+    <string name="onboarding_skip">वगळा</string>
+    <string name="onboarding_title">अचूक आकार.\nअपलोड नाही.</string>
+    <string name="onboarding_subtitle">थेट तुमच्या फोनवरच फोटोचा आकार बदला, KB किंवा MB मर्यादेपर्यंत कॉम्प्रेस करा, फॉरमॅट बदला आणि तयार करा.</string>
+    <string name="onboarding_point_verified_title">सेव्ह करण्यापूर्वी तपासलेला आउटपुट</string>
+    <string name="onboarding_point_verified_desc">प्रत्येक तयार फाइलचे वास्तविक बाइट्स, पिक्सेल आकार, फॉरमॅट आणि डिकोड वैधता तपासली जाते.</string>
+    <string name="onboarding_point_private_title">ऑफलाइन आणि खाजगी</string>
+    <string name="onboarding_point_private_desc">खात्याची गरज नाही आणि संपूर्ण गॅलरीची परवानगी नाही. तुमचे फोटो तुमच्या डिव्हाइसवरच राहतात.</string>
+    <string name="onboarding_point_fast_title">काटेकोर फॉर्म मर्यादांसाठी</string>
+    <string name="onboarding_point_fast_desc">योग्य गुणवत्तेत लक्ष्य गाठणे शक्य नसल्यास स्पष्ट पर्याय दाखवले जातात.</string>
+    <string name="onboarding_choose_language">भाषा निवडा</string>
+    <string name="onboarding_get_started">सुरू करा</string>
+
+    <string name="home_title">फोटो युटिलिटी</string>
+    <string name="home_privacy_pill">ऑन-डिव्हाइस • ऑफलाइन • अपलोड नाही</string>
+    <string name="home_recovery_title">मागील काम मध्येच थांबले होते</string>
+    <string name="home_recovery_message">तात्पुरत्या फाइल्स आपोआप साफ केल्या आहेत. तुम्ही पुन्हा सुरक्षितपणे सुरू करू शकता.</string>
+    <string name="home_section_core_tools">इतर साधने</string>
+    <string name="home_section_utilities">लायब्ररी आणि सेटिंग्ज</string>
+    <string name="home_section_recent">अलीकडील क्रिया</string>
+    <string name="home_recent_empty_title">अद्याप कोणतीही प्रक्रिया केलेली इमेज नाही</string>
+    <string name="home_recent_empty_message">येथे फक्त कामाचा मेटाडेटा स्थानिकरीत्या जतन केला जातो—तुमच्या फोटोच्या प्रती नाहीत.</string>
+    <string name="home_recent_generic_task">इमेज काम</string>
+
+    <string name="tool_compress_title">आकारानुसार कॉम्प्रेस करा</string>
+    <string name="tool_compress_subtitle">पडताळलेल्या आउटपुट बाइट्ससह KB किंवा MB मर्यादा गाठा</string>
+    <string name="tool_compress_badge">पडताळलेले</string>
+    <string name="tool_compress_cta">फोटो कॉम्प्रेस करा</string>
+
+    <string name="tool_resize_title">पिक्सेल आकार बदला</string>
+    <string name="tool_resize_subtitle">अॅस्पेक्ट लॉकसह रुंदी व उंची ठरवा</string>
+
+    <string name="tool_convert_title">फॉरमॅट बदला</string>
+    <string name="tool_convert_subtitle">JPEG, PNG व WebP मध्ये सुरक्षित रूपांतरण</string>
+
+    <string name="tool_edit_title">क्रॉप, रोटेट व फ्लिप</string>
+    <string name="tool_edit_subtitle">EXIF ओरिएंटेशन योग्य ठेवून फ्रेमिंग बदला</string>
+
+    <string name="tool_presets_title">आवश्यकता प्रीसेट</string>
+    <string name="tool_presets_subtitle">सामान्य आकार टेम्पलेट्स आणि कस्टम तपासणी</string>
+
+    <string name="tool_history_title">अलीकडील इतिहास</string>
+    <string name="tool_history_subtitle">फक्त मेटाडेटा क्रिया सूची</string>
+
+    <string name="tool_settings_title">सेटिंग्ज</string>
+    <string name="tool_settings_subtitle">भाषा, थीम, डीफॉल्ट आणि गोपनीयता</string>
+
+    <string name="status_completed">पूर्ण</string>
+    <string name="status_interrupted">व्यत्यय आला</string>
+    <string name="status_cancelled">रद्द</string>
+    <string name="status_failed">अयशस्वी</string>
+    <string name="status_other">जतन केले</string>
+
+    <plurals name="home_view_recent_count">
+        <item quantity="one">पहा (%d)</item>
+        <item quantity="other">सर्व पहा (%d)</item>
+    </plurals>
+</resources>

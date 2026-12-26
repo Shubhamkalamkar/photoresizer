@@ -1,0 +1,91 @@
+<resources>
+    <string name="compress_screen_title">आकार के अनुसार संपीड़ित करें</string>
+    <string name="compress_cd_kb_info">KB आकार सीमा कैसे काम करती है</string>
+    <string name="compress_kb_info_title">1 KB = 1,000 बाइट्स क्यों?</string>
+    <string name="compress_kb_info_body">कुछ पोर्टल 1 KB = 1,000 बाइट्स और कुछ 1,024 बाइट्स मानते हैं। डिफ़ॉल्ट रूप से 1,000 बाइट्स की सख्त सीमा रखने से आपकी फ़ाइल दोनों जांचों में पास होती है। इसे सेटिंग्स में बदला जा सकता है।</string>
+
+    <string name="compress_pick_title">संपीड़ित करने के लिए फ़ोटो चुनें</string>
+    <string name="compress_pick_subtitle">लक्ष्य KB/MB आकार दर्ज करें और सेव करने से पहले वास्तविक फ़ाइल आकार सत्यापित करें।</string>
+    <string name="compress_action_pick">फ़ोटो चुनें</string>
+    <string name="compress_action_pick_another">दूसरी फ़ोटो चुनें</string>
+    <string name="compress_action_process">संपीड़ित करें व जांचें</string>
+    <string name="compress_action_save">गैलरी में सेव करें</string>
+    <string name="compress_action_save_as">इस रूप में सेव करें…</string>
+    <string name="compress_action_save_as_folder">अन्य स्थान पर सेव करें…</string>
+    <string name="compress_action_share">शेयर करें</string>
+    <string name="compress_action_adjust">सेटिंग्स बदलें</string>
+    <string name="compress_action_switch_jpeg">JPEG चुनें</string>
+    <string name="compress_action_switch_webp">WebP चुनें</string>
+    <string name="compress_action_enable_downscale_retry">आयाम घटाने की अनुमति दें व फिर प्रयास करें</string>
+
+    <string name="compress_loading_metadata">इमेज विवरण पढ़ा जा रहा है…</string>
+    <string name="compress_mode_target_size">लक्ष्य आकार</string>
+    <string name="compress_mode_quality">गुणवत्ता %</string>
+    <string name="compress_section_target">अधिकतम फ़ाइल आकार</string>
+    <string name="compress_label_max_size">अधिकतम लक्ष्य</string>
+    <string name="compress_label_quality">गुणवत्ता</string>
+    <string name="compress_label_min_quality">न्यूनतम स्वीकार्य गुणवत्ता</string>
+    <string name="compress_toggle_downscale_title">आवश्यक होने पर आयाम घटाएं</string>
+    <string name="compress_toggle_downscale_desc">केवल तब चौड़ाई व ऊंचाई घटाता है जब केवल गुणवत्ता से लक्ष्य पूरा न हो।</string>
+
+    <string name="compress_section_format">आउटपुट फ़ॉर्मैट</string>
+    <string name="compress_png_warning_title">छोटे KB लक्ष्य के लिए PNG उपयुक्त नहीं</string>
+    <string name="compress_png_warning_message">PNG लॉसलेस है, इसलिए फ़ोटो बड़ी रहती है। भरोसेमंद KB संपीड़न के लिए JPEG या WebP चुनें।</string>
+    <string name="compress_alpha_flatten_label">JPEG पारदर्शिता सपोर्ट नहीं करता। पृष्ठभूमि रंग चुनें:</string>
+    <string name="compress_bg_white">सफ़ेद पृष्ठभूमि</string>
+    <string name="compress_bg_gray">हल्की ग्रे पृष्ठभूमि</string>
+    <string name="compress_bg_black">काली पृष्ठभूमि</string>
+
+    <string name="compress_stage_preparing">तैयारी हो रही है…</string>
+    <string name="compress_stage_decoding">सुरक्षित डिकोड…</string>
+    <string name="compress_stage_searching">आउटपुट आकार मापा जा रहा है…</string>
+    <string name="compress_stage_verifying">अंतिम फ़ाइल की जांच…</string>
+    <string name="compress_processing_hint">हर प्रयास वास्तविक एन्कोडेड फ़ाइल से मापा जाता है।</string>
+    <string name="compress_attempt_detail">प्रयास %1$d • मापा गया: %2$s</string>
+
+    <string name="compress_result_achieved_title">लक्ष्य पूरा व सत्यापित</string>
+    <string name="compress_result_saved_title">सेव व सत्यापित</string>
+    <string name="compress_result_achieved_msg">मापा गया %1$s ≤ %2$s (गुणवत्ता %3$d%%, मूल आयाम सुरक्षित)।</string>
+    <string name="compress_result_achieved_scaled_msg">मापा गया %1$s ≤ %2$s (गुणवत्ता %3$d%%, सीमा हेतु आयाम घटाए गए)।</string>
+    <string name="compress_result_quality_msg">मापा गया %1$s (गुणवत्ता %2$d%%)। सेव या शेयर के लिए तैयार।</string>
+    <string name="compress_result_under_title">पहले से लक्ष्य से कम</string>
+    <string name="compress_result_under_msg">फ़ाइल पहले से %1$s है (सीमा %2$s)। बिना बढ़ाए उच्च गुणवत्ता रखी गई।</string>
+    <string name="compress_result_not_reached_title">लक्ष्य प्राप्त नहीं हो सका</string>
+    <string name="compress_result_not_reached_msg">सर्वोत्तम सत्यापित फ़ाइल %1$s है (लक्ष्य %2$s था)। %3$s</string>
+
+    <string name="compress_reason_lossless">PNG लॉसलेस है और गुणवत्ता कम नहीं करता।</string>
+    <string name="compress_reason_quality_floor">आयाम घटाए बिना न्यूनतम गुणवत्ता सीमा तक पहुंच गए।</string>
+    <string name="compress_reason_dim_floor">न्यूनतम सुरक्षित गुणवत्ता और आयाम सीमा तक पहुंच गए।</string>
+    <string name="compress_reason_budget">सीमा तक पहुंचने से पहले सुरक्षित सर्च सीमा पूरी हुई।</string>
+
+    <string name="compress_metric_size">फ़ाइल आकार</string>
+    <string name="compress_metric_dimensions">आयाम</string>
+    <string name="compress_metric_format">फ़ॉर्मैट</string>
+    <string name="compress_metric_attempts">मापे गए प्रयास</string>
+    <string name="compress_metric_delta_badge">आकार परिवर्तन: %s</string>
+
+    <string name="compress_discard_title">बदलाव छोड़ें?</string>
+    <string name="compress_discard_message">वापस जाने पर बिना सेव किया आउटपुट और अस्थायी फ़ाइलें हट जाएंगी।</string>
+    <string name="compress_discard_confirm">छोड़ें</string>
+
+    <string name="compress_val_empty">आकार सीमा दर्ज करें</string>
+    <string name="compress_val_not_number">मान्य संख्या दर्ज करें</string>
+    <string name="compress_val_too_small">न्यूनतम लक्ष्य 2 KB है</string>
+    <string name="compress_val_too_large">अधिकतम लक्ष्य 50 MB है</string>
+
+    <string name="compress_error_title">इमेज संपीड़ित नहीं हो सकी</string>
+    <string name="compress_err_permission">इस फ़ोटो की अनुमति अब उपलब्ध नहीं है। कृपया दोबारा चुनें।</string>
+    <string name="compress_err_unsupported">यह इमेज फ़ॉर्मैट समर्थित नहीं है।</string>
+    <string name="compress_err_corrupted">यह फ़ाइल खराब या अपठनीय है।</string>
+    <string name="compress_err_empty">यह फ़ाइल खाली (0 बाइट) है।</string>
+    <string name="compress_err_storage">इस इमेज को सुरक्षित रूप से प्रोसेस करने के लिए पर्याप्त स्टोरेज नहीं है।</string>
+    <string name="compress_err_oom">मेमोरी कम पड़ी। कृपया छोटी फ़ोटो चुनें।</string>
+    <string name="compress_err_verification">आउटपुट फ़ाइल सुरक्षा जांच में विफल रही और हटा दी गई।</string>
+    <string name="compress_err_generic">संपीड़न के दौरान समस्या आई। कृपया पुनः प्रयास करें।</string>
+
+    <string name="compress_toast_saved_gallery">Pictures/PhotoUtility में सेव किया गया</string>
+    <string name="compress_toast_saved_saf">फ़ाइल सेव की गई</string>
+    <string name="compress_toast_save_failed">फ़ाइल सेव नहीं हो सकी। कृपया स्टोरेज जांचें।</string>
+    <string name="compress_toast_share_failed">इस डिवाइस पर शेयर शीट नहीं खुल सकी।</string>
+    <string name="compress_toast_cancelled">संपीड़न रद्द किया गया और अस्थायी फ़ाइलें हटाई गईं।</string>
+</resources>

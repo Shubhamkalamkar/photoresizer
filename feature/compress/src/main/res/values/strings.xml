@@ -1,0 +1,91 @@
+<resources>
+    <string name="compress_screen_title">Compress to Size</string>
+    <string name="compress_cd_kb_info">How KB size limits work</string>
+    <string name="compress_kb_info_title">Why 1 KB = 1,000 bytes?</string>
+    <string name="compress_kb_info_body">Some upload portals check file size using 1 KB = 1,000 bytes while others use 1,024 bytes. By keeping your output at or below the stricter 1,000-byte limit by default, your file satisfies both checks. You can change this convention in Settings.</string>
+
+    <string name="compress_pick_title">Choose a photo to compress</string>
+    <string name="compress_pick_subtitle">Enter a target KB/MB size and verify the real encoded file size before saving or sharing.</string>
+    <string name="compress_action_pick">Choose photo</string>
+    <string name="compress_action_pick_another">Choose another photo</string>
+    <string name="compress_action_process">Compress &amp; verify</string>
+    <string name="compress_action_save">Save to Gallery</string>
+    <string name="compress_action_save_as">Save as…</string>
+    <string name="compress_action_save_as_folder">Save to another location…</string>
+    <string name="compress_action_share">Share</string>
+    <string name="compress_action_adjust">Adjust settings</string>
+    <string name="compress_action_switch_jpeg">Switch to JPEG</string>
+    <string name="compress_action_switch_webp">Switch to WebP</string>
+    <string name="compress_action_enable_downscale_retry">Allow dimension reduction &amp; retry</string>
+
+    <string name="compress_loading_metadata">Reading image details…</string>
+    <string name="compress_mode_target_size">Target size</string>
+    <string name="compress_mode_quality">Quality %</string>
+    <string name="compress_section_target">Maximum file size</string>
+    <string name="compress_label_max_size">Target max</string>
+    <string name="compress_label_quality">Quality</string>
+    <string name="compress_label_min_quality">Minimum acceptable quality</string>
+    <string name="compress_toggle_downscale_title">Allow reducing dimensions if needed</string>
+    <string name="compress_toggle_downscale_desc">Only shrinks width &amp; height when quality alone cannot meet the limit.</string>
+
+    <string name="compress_section_format">Output format</string>
+    <string name="compress_png_warning_title">PNG is not ideal for small KB targets</string>
+    <string name="compress_png_warning_message">PNG is lossless, so photos stay large. Switch to JPEG or WebP for dependable target-KB compression.</string>
+    <string name="compress_alpha_flatten_label">JPEG does not support transparency. Choose background fill:</string>
+    <string name="compress_bg_white">White background</string>
+    <string name="compress_bg_gray">Light gray background</string>
+    <string name="compress_bg_black">Black background</string>
+
+    <string name="compress_stage_preparing">Preparing…</string>
+    <string name="compress_stage_decoding">Decoding safely…</string>
+    <string name="compress_stage_searching">Measuring output size…</string>
+    <string name="compress_stage_verifying">Verifying final file…</string>
+    <string name="compress_processing_hint">Every attempt is measured from the real encoded file.</string>
+    <string name="compress_attempt_detail">Attempt %1$d • Measured: %2$s</string>
+
+    <string name="compress_result_achieved_title">Target achieved &amp; verified</string>
+    <string name="compress_result_saved_title">Saved &amp; verified</string>
+    <string name="compress_result_achieved_msg">Measured %1$s ≤ %2$s at quality %3$d%% (original dimensions kept).</string>
+    <string name="compress_result_achieved_scaled_msg">Measured %1$s ≤ %2$s at quality %3$d%% (dimensions reduced to meet limit).</string>
+    <string name="compress_result_quality_msg">Measured %1$s at quality %2$d%%. Ready to save or share.</string>
+    <string name="compress_result_under_title">Already under target</string>
+    <string name="compress_result_under_msg">File is already %1$s (under your %2$s limit). Kept maximum quality without inflating it.</string>
+    <string name="compress_result_not_reached_title">Target could not be reached</string>
+    <string name="compress_result_not_reached_msg">Best verified file is %1$s (target was %2$s). %3$s</string>
+
+    <string name="compress_reason_lossless">PNG is lossless and ignores quality reduction.</string>
+    <string name="compress_reason_quality_floor">Reached minimum acceptable quality without shrinking dimensions.</string>
+    <string name="compress_reason_dim_floor">Reached minimum safe quality and dimension limits.</string>
+    <string name="compress_reason_budget">Reached search safety budget before hitting the limit.</string>
+
+    <string name="compress_metric_size">File size</string>
+    <string name="compress_metric_dimensions">Dimensions</string>
+    <string name="compress_metric_format">Format</string>
+    <string name="compress_metric_attempts">Measured tries</string>
+    <string name="compress_metric_delta_badge">Size change: %s</string>
+
+    <string name="compress_discard_title">Discard changes?</string>
+    <string name="compress_discard_message">Going back will delete your unsaved compressed output and temporary files.</string>
+    <string name="compress_discard_confirm">Discard</string>
+
+    <string name="compress_val_empty">Enter a size limit</string>
+    <string name="compress_val_not_number">Enter a valid number</string>
+    <string name="compress_val_too_small">Minimum target is 2 KB</string>
+    <string name="compress_val_too_large">Maximum target is 50 MB</string>
+
+    <string name="compress_error_title">Could not compress image</string>
+    <string name="compress_err_permission">Access to this photo is no longer available. Please pick it again.</string>
+    <string name="compress_err_unsupported">This image format is not supported.</string>
+    <string name="compress_err_corrupted">This file appears damaged or unreadable.</string>
+    <string name="compress_err_empty">This file is empty (0 bytes).</string>
+    <string name="compress_err_storage">Not enough free storage space to process this image safely.</string>
+    <string name="compress_err_oom">This image required too much memory. Try a smaller photo or lower dimensions.</string>
+    <string name="compress_err_verification">The output file failed safety verification and was discarded.</string>
+    <string name="compress_err_generic">Something went wrong while compressing this image. Please try again.</string>
+
+    <string name="compress_toast_saved_gallery">Saved to Pictures/PhotoUtility</string>
+    <string name="compress_toast_saved_saf">File saved</string>
+    <string name="compress_toast_save_failed">Could not save file. Please check available storage and retry.</string>
+    <string name="compress_toast_share_failed">Could not open share sheet on this device.</string>
+    <string name="compress_toast_cancelled">Compression cancelled and temporary files removed.</string>
+</resources>

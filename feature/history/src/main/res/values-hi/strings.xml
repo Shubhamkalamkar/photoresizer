@@ -1,0 +1,20 @@
+<resources>
+    <string name="history_screen_title">हाल का इतिहास</string>
+    <string name="history_cd_clear">इतिहास साफ़ करें</string>
+    <string name="history_privacy_note">केवल मेटाडेटा — यहाँ कोई फ़ोटो या फ़ाइल पथ सहेजा नहीं जाता।</string>
+    <string name="history_empty_title">अभी कोई इतिहास नहीं</string>
+    <string name="history_empty_message">पूरे हुए कार्य यहाँ हल्के स्थानीय मेटाडेटा के रूप में दिखते हैं। आपकी फ़ोटो सुरक्षित रहती हैं।</string>
+    <string name="history_clear_title">सारा इतिहास साफ़ करें?</string>
+    <string name="history_clear_message">इससे केवल स्थानीय सूची हटेगी। गैलरी में सेव की गई फ़ोटो सुरक्षित रहेंगी।</string>
+    <string name="history_clear_confirm">साफ़ करें</string>
+    <string name="history_op_compress">संपीड़न</string>
+    <string name="history_op_resize">रीसाइज़</string>
+    <string name="history_op_convert">रूपांतरण</string>
+    <string name="history_op_edit">संपादन</string>
+    <string name="history_op_other">कार्य</string>
+    <string name="history_status_done">पूर्ण</string>
+    <string name="history_status_interrupted">बाधित</string>
+    <string name="history_status_cancelled">रद्द</string>
+    <string name="history_status_failed">विफल</string>
+    <string name="history_status_other">दर्ज</string>
+</resources>

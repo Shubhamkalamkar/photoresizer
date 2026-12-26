@@ -1,0 +1,76 @@
+<resources>
+    <string name="resize_screen_title">पिक्सेल आकार बदलें</string>
+    <string name="resize_pick_title">आकार बदलने के लिए फ़ोटो चुनें</string>
+    <string name="resize_pick_subtitle">Android Photo Picker से एक इमेज चुनें। पूरी गैलरी की अनुमति नहीं मांगी जाती।</string>
+    <string name="resize_action_pick">फ़ोटो चुनें</string>
+    <string name="resize_action_pick_another">दूसरी फ़ोटो चुनें</string>
+    <string name="resize_action_process">आकार बदलें व जांचें</string>
+    <string name="resize_action_save">गैलरी में सेव करें</string>
+    <string name="resize_action_save_as">इस रूप में सेव करें…</string>
+    <string name="resize_action_save_as_folder">अन्य स्थान पर सेव करें…</string>
+    <string name="resize_action_share">शेयर करें</string>
+    <string name="resize_action_adjust">सेटिंग्स बदलें</string>
+
+    <string name="resize_loading_metadata">इमेज विवरण पढ़ा जा रहा है…</string>
+    <string name="resize_section_dimensions">लक्ष्य पिक्सेल आकार</string>
+    <string name="resize_label_width">चौड़ाई</string>
+    <string name="resize_label_height">ऊंचाई</string>
+    <string name="resize_cd_toggle_aspect_lock">आस्पेक्ट रेशियो लॉक बदलें</string>
+    <string name="resize_cd_aspect_locked">आस्पेक्ट रेशियो लॉक है</string>
+    <string name="resize_cd_aspect_unlocked">आस्पेक्ट रेशियो अनलॉक है</string>
+    <string name="resize_stretch_warning_title">इमेज का अनुपात बदला है</string>
+    <string name="resize_stretch_warning_message">आस्पेक्ट रेशियो अनलॉक है और नया आकार मूल अनुपात से अलग है, जिससे इमेज खिंच सकती है।</string>
+
+    <string name="resize_section_format">आउटपुट फ़ॉर्मैट</string>
+    <string name="resize_label_quality">गुणवत्ता</string>
+    <string name="resize_png_lossless_note">PNG लॉसलेस है और पारदर्शिता बचाता है। छोटे आकार के लिए JPEG या WebP चुनें।</string>
+    <string name="resize_alpha_flatten_label">JPEG पारदर्शिता सपोर्ट नहीं करता। पृष्ठभूमि रंग चुनें:</string>
+    <string name="resize_bg_white">सफ़ेद पृष्ठभूमि</string>
+    <string name="resize_bg_gray">हल्की ग्रे पृष्ठभूमि</string>
+    <string name="resize_bg_black">काली पृष्ठभूमि</string>
+
+    <string name="resize_section_resampling">स्केलिंग गुणवत्ता</string>
+    <string name="resize_resampling_high_quality">स्पष्ट (प्रोग्रेसिव)</string>
+    <string name="resize_resampling_standard">तेज़ (सामान्य)</string>
+
+    <string name="resize_stage_preparing">तैयारी हो रही है…</string>
+    <string name="resize_stage_decoding">सुरक्षित डिकोड…</string>
+    <string name="resize_stage_resizing">आकार बदला जा रहा है…</string>
+    <string name="resize_stage_encoding">फ़ाइल बनाई जा रही है…</string>
+    <string name="resize_stage_verifying">आउटपुट की जांच…</string>
+    <string name="resize_processing_hint">बड़ी इमेज में डिवाइस पर कुछ सेकंड लग सकते हैं।</string>
+
+    <string name="resize_result_verified_title">आउटपुट सत्यापित</string>
+    <string name="resize_result_saved_title">सेव व सत्यापित</string>
+    <string name="resize_result_verified_message">जांची गई फ़ाइल: %1$s • %2$s। सेव या शेयर के लिए तैयार।</string>
+    <string name="resize_metric_size">फ़ाइल आकार</string>
+    <string name="resize_metric_dimensions">आयाम</string>
+    <string name="resize_metric_format">फ़ॉर्मैट</string>
+    <string name="resize_metric_delta_badge">आकार परिवर्तन: %s</string>
+
+    <string name="resize_discard_title">बदलाव छोड़ें?</string>
+    <string name="resize_discard_message">वापस जाने पर बिना सेव किया हुआ आउटपुट और अस्थायी फ़ाइलें हट जाएंगी।</string>
+    <string name="resize_discard_confirm">छोड़ें</string>
+
+    <string name="resize_val_empty">मान दर्ज करें</string>
+    <string name="resize_val_not_number">केवल अंक दर्ज करें</string>
+    <string name="resize_val_too_small">न्यूनतम 16 px</string>
+    <string name="resize_val_too_large">अधिकतम 12,000 px</string>
+    <string name="resize_val_max_pixels">कुल पिक्सेल सुरक्षित सीमा (48 MP) से अधिक हैं</string>
+
+    <string name="resize_error_title">इमेज प्रोसेस नहीं हो सकी</string>
+    <string name="resize_err_permission">इस फ़ोटो की अनुमति अब उपलब्ध नहीं है। कृपया दोबारा चुनें।</string>
+    <string name="resize_err_unsupported">यह इमेज फ़ॉर्मैट समर्थित नहीं है।</string>
+    <string name="resize_err_corrupted">यह फ़ाइल खराब या अपठनीय है।</string>
+    <string name="resize_err_empty">यह फ़ाइल खाली (0 बाइट) है।</string>
+    <string name="resize_err_storage">इस इमेज को सुरक्षित रूप से प्रोसेस करने के लिए पर्याप्त स्टोरेज नहीं है।</string>
+    <string name="resize_err_oom">मेमोरी कम पड़ी। कृपया छोटा आकार चुनें।</string>
+    <string name="resize_err_verification">आउटपुट फ़ाइल सुरक्षा जांच में विफल रही और हटा दी गई।</string>
+    <string name="resize_err_generic">प्रोसेसिंग में समस्या आई। कृपया पुनः प्रयास करें।</string>
+
+    <string name="resize_toast_saved_gallery">Pictures/PhotoUtility में सेव किया गया</string>
+    <string name="resize_toast_saved_saf">फ़ाइल सेव की गई</string>
+    <string name="resize_toast_save_failed">फ़ाइल सेव नहीं हो सकी। कृपया स्टोरेज जांचें।</string>
+    <string name="resize_toast_share_failed">इस डिवाइस पर शेयर शीट नहीं खुल सकी।</string>
+    <string name="resize_toast_cancelled">रीसाइज़ रद्द किया गया और अस्थायी फ़ाइलें हटाई गईं।</string>
+</resources>

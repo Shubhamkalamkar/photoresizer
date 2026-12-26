@@ -1,0 +1,20 @@
+<resources>
+    <string name="history_screen_title">Recent History</string>
+    <string name="history_cd_clear">Clear history</string>
+    <string name="history_privacy_note">Metadata only — no photos or file paths are saved here.</string>
+    <string name="history_empty_title">No history yet</string>
+    <string name="history_empty_message">Completed tasks appear here as lightweight local metadata only. Your photos stay private on your device.</string>
+    <string name="history_clear_title">Clear all history?</string>
+    <string name="history_clear_message">This removes the local activity log. Your saved images in Gallery are not affected.</string>
+    <string name="history_clear_confirm">Clear</string>
+    <string name="history_op_compress">Compress</string>
+    <string name="history_op_resize">Resize</string>
+    <string name="history_op_convert">Convert</string>
+    <string name="history_op_edit">Edit</string>
+    <string name="history_op_other">Task</string>
+    <string name="history_status_done">Done</string>
+    <string name="history_status_interrupted">Interrupted</string>
+    <string name="history_status_cancelled">Cancelled</string>
+    <string name="history_status_failed">Failed</string>
+    <string name="history_status_other">Logged</string>
+</resources>

@@ -1,0 +1,16 @@
+<resources>
+    <string name="ds_cd_navigate_back">वापस जाएं</string>
+    <string name="ds_action_cancel">रद्द करें</string>
+    <string name="ds_action_dismiss">हटाएं</string>
+    <string name="ds_action_change">बदलें</string>
+    <string name="ds_action_got_it">समझ गए</string>
+    <string name="ds_action_keep_editing">संपादन जारी रखें</string>
+    <string name="ds_state_cancelling">रद्द करके साफ़ किया जा रहा है…</string>
+    <string name="ds_label_metric">विवरण</string>
+    <string name="ds_label_original">मूल</string>
+    <string name="ds_label_output">आउटपुट</string>
+    <string name="ds_preview_split">तुलना</string>
+    <string name="ds_preview_split_state">मूल दृश्यमान: %d%%</string>
+    <string name="ds_cd_preview_original">मूल इमेज प्रीव्यू</string>
+    <string name="ds_cd_preview_output">प्रोसेस की गई इमेज प्रीव्यू</string>
+</resources>

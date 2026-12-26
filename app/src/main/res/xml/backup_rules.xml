@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Exclude transient checkpoints, history metadata, and cache/temp files from legacy Auto Backup (API <= 30). -->
+<full-backup-content>
+    <exclude domain="file" path="active_job.json" />
+    <exclude domain="file" path="active_job.json.tmp" />
+    <exclude domain="file" path="history_metadata.json" />
+    <exclude domain="file" path="history_metadata.json.bak" />
+    <exclude domain="file" path="history_metadata.json.tmp" />
+    <exclude domain="file" path="history_metadata.json.corrupt" />
+</full-backup-content>

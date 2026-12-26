@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Privacy-first extraction rules (API 31+): never back up temp processing state or history metadata. -->
+<data-extraction-rules>
+    <cloud-backup>
+        <exclude domain="file" path="active_job.json" />
+        <exclude domain="file" path="active_job.json.tmp" />
+        <exclude domain="file" path="history_metadata.json" />
+        <exclude domain="file" path="history_metadata.json.bak" />
+        <exclude domain="file" path="history_metadata.json.tmp" />
+        <exclude domain="file" path="history_metadata.json.corrupt" />
+    </cloud-backup>
+    <device-transfer>
+        <exclude domain="file" path="active_job.json" />
+        <exclude domain="file" path="active_job.json.tmp" />
+    </device-transfer>
+</data-extraction-rules>
